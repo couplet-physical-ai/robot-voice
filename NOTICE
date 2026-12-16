@@ -1,0 +1,5 @@
+Copyright 2026 Exowatt, Inc.
+
+This fresh export includes only original text-intent parsing and a NumPy-based synthetic room-acoustics model. Speech recognition/synthesis code, external voice-model integrations, audio samples and recordings, robot or simulator adapters, browser assets, and vendored third-party files are excluded.
+
+NumPy is fetched separately from its public package source under its BSD-3-Clause license; pytest is a development dependency fetched separately under its MIT license. Neither is bundled here.
